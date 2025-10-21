@@ -1,0 +1,50 @@
+[
+  {
+    "city":"Jo\u00e3o Pessoa",
+    "estado":"PB",
+    "date_only":1704412800000,
+    "temp_max_media":33.5,
+    "temp_min_media":25.1,
+    "precip_total":0.0
+  },
+  {
+    "city":"Jo\u00e3o Pessoa",
+    "estado":"PB",
+    "date_only":1707523200000,
+    "temp_max_media":35.2,
+    "temp_min_media":26.0,
+    "precip_total":0.0
+  },
+  {
+    "city":"Jo\u00e3o Pessoa",
+    "estado":"PB",
+    "date_only":1721520000000,
+    "temp_max_media":38.7,
+    "temp_min_media":27.4,
+    "precip_total":0.0
+  },
+  {
+    "city":"OutraCidade",
+    "estado":"SP",
+    "date_only":1715731200000,
+    "temp_max_media":25.0,
+    "temp_min_media":15.0,
+    "precip_total":5.0
+  },
+  {
+    "city":"Patos",
+    "estado":"PB",
+    "date_only":1710201600000,
+    "temp_max_media":30.1,
+    "temp_min_media":20.3,
+    "precip_total":50.0
+  },
+  {
+    "city":"Patos",
+    "estado":"PB",
+    "date_only":1719705600000,
+    "temp_max_media":29.9,
+    "temp_min_media":19.8,
+    "precip_total":120.4
+  }
+]
